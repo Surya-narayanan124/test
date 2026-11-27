@@ -1,5 +1,21 @@
-BufferOverflowLab.exe
+
+# Compiled files
+*.exe
 *.o
 *.obj
-.vs/
-.vscode/.browse.VC.db
+*.dll
+
+# VS Code local settings
+.vscode/*.log
+
+# Vercel local configuration
+.vercel
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.log
