@@ -1,0 +1,5 @@
+BufferOverflowLab.exe
+*.o
+*.obj
+.vs/
+.vscode/.browse.VC.db

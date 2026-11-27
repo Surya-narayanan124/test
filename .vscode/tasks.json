@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [{
+    "label": "Build BufferOverflowLab",
+    "type": "shell",
+    "command": "g++",
+    "args": ["-std=c++17","-Wall","-Wextra","backend/main.cpp","backend/analyzer.cpp","-o","BufferOverflowLab.exe","-lws2_32"],
+    "options": {"cwd":"${workspaceFolder}"},
+    "problemMatcher":["$gcc"],
+    "group":{"kind":"build","isDefault":true}
+  }]
+}
